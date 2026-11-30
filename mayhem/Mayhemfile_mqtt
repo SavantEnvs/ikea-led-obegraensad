@@ -1,0 +1,11 @@
+project: savantenvs/ikea-led-obegraensad
+target: mqtt
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mqtt/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_mqtt
+    libfuzzer: true
+    timeout: 10

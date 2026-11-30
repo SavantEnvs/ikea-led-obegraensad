@@ -1,0 +1,2 @@
+
+{"ntpServer":"ntp.example.org","weatherLocation":"Oslo","tzInfo":"UTC0","autoStartSchedule":true,"mqttEnabled":true,"mqttHost":"h","mqttPort":1884,"mqttTopic":"a/b","mqttDiscovery":true,"mqttDiscoveryPrefix":"ha"}

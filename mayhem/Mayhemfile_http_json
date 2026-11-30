@@ -1,0 +1,11 @@
+project: savantenvs/ikea-led-obegraensad
+target: http-json
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-json/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_http_json
+    libfuzzer: true
+    timeout: 10
